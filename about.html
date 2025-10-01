@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="О нас">
+    <!-- font-awesome Для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Шрифты -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Наш CSS - кастомные стили -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>То, что мы умеем</title>
+</head>
+
+<body>
+    <!-- шапка -->
+    <header class="top-bar">
+        <div class="top-logo">
+            <a href="index.html"><img src="Image/Cards/logo.png" alt=""></a>
+        </div>
+        <div class="top-slogan">Наша компания</div>
+        <div class="top-phone">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+79871234567">+7(987)1234567</a>
+            <button id="themeToggle">
+                <img id="themeIcon" src="Image/Icons/moon.svg" alt="Тёмная тема">
+            </button>
+        </div>
+    </header>
+
+    <!-- меню -->
+    <nav class="menu-wrapper">
+        <button class="menu-icon"><i class="fas fa-bars"></i></button>
+        <ul class="menu-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html" class="active">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- контент -->
+    <main class="container">
+        <h1>Только профессиональное и сертифицированное оборудование</h1>
+        <br>
+        <div class="carous-center">
+            <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="Image/Cards/x.png" class="d-block w-70" alt="Рентген">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Image/Cards/infu.png" class="d-block w-70" alt="Инфузомат">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Image/Cards/kt.png" class="d-block w-70" alt="Компьютерная томография (КТ)">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Image/Cards/mrt.png" class="d-block w-70" alt="Магнитно-резонансная томография (МРТ)">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Image/Cards/nda.png" class="d-block w-70" alt="Наркозно-дыхательный аппарат(НДА)">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Image/Cards/uzi.png" class="d-block w-70"
+                            alt="Ультразвуковая диагностика (УЗИ) для животных">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Предыдущий</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Следующий</span>
+                </button>
+            </div>
+        </div>
+
+
+
+    </main>
+    <br>
+    <!-- подвал -->
+    <footer class="footer">
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p><i class="fas fa-phone"></i>&nbsp;<a href="tel:+79871234567">+7(987)1234567</a></p>
+            <p><i class="fas fa-envelope"></i>&nbsp;<a href="mailto:info@mysite.ru">info@mysite.ru</a></p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <p>
+                <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                 <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-wikipedia-w"></i></a>
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Наша миссия</h3>
+            <p>Мы заботимся о здоровье животных и безопасности продукции животного происхождения, чтобы каждый житель города мог доверять качеству и быть уверен в благополучии своих питомцев</p>
+        </div>
+
+    </footer>
+
+    <button id="topBtn" onclick="scrollToTop()">↑</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="js/gotop.js"></script>
+    <script src="js/bmenu.js"></script>
+    <script src="js/theme.js"></script>
+    
+
+</body>
+
+</html>

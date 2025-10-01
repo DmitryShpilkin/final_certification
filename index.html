@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ветлечебница СПб">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Государственная ветеринарная станция</title>
+</head>
+
+<body>
+    <!-- шапка -->
+    <header class="top-bar">
+        <div class="top-logo">
+            <a href="index.html"><img src="Image/Cards/logo.png" alt="Лого компании"></a>
+        </div>
+        <div class="top-slogan">ГБУ «Санкт-Петербургская горветстанция»</div>
+        <div class="top-phone">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+79871234567">+7(987)1234567</a>
+            <button id="themeToggle">
+                <img id="themeIcon" src="Image/Icons/moon.svg" alt="Тёмная тема">
+            </button>
+        </div>
+    </header>
+
+    <!-- меню -->
+    <nav class="menu-wrapper">
+        <button class="menu-icon"><i class="fas fa-bars"></i></button>
+        <ul class="menu-list">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- контент -->
+    <main class="main-content">
+        <h1>Санкт-Петербургское государственное бюджетное учреждение «Санкт-Петербургская городская станция по борьбе с
+            болезнями животных»</h1>
+
+        <p class="text-content">Учреждение государственной ветеринарной службы Российской Федерации</p>
+
+        <div class="card-grid">
+            <div class="card">
+                <img src="Image/Cards/card1.png" alt="Услуга 1" onclick="openLightBox('Image/Cards/card1.png')">
+                <div class="card-text">
+                    <h2>Обеспечение эпизоотического благополучия</h2>
+                    <p> По болезням общим для человека и животных Санкт-Петербурга ГБУ «Санкт-Петербургская
+                        горветстанция» проводит через свои подразделения - лечебные группы в административных районах
+                        Санкт-Петербурга и 14 лабораторий ветеринарно-санитарной экспертизы на сельскохозяйственных и
+                        продовольственных рынках нашего города. Более чем на 900 пищевых объектах города работу по
+                        обеспечению безопасности продукции животного происхождения осуществляют ветеринарные врачи наших
+                        подразделений. </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Image/Cards/card2.png" alt="Услуга 2" onclick="openLightBox('Image/Cards/card2.png')">
+                <div class="card-text">
+                    <h2>Вакцинация</h2>
+                    <p>Во всех районных ветеринарных станциях Вы можете получить услуги по профилактической вакцинации
+                        животных с применением вакцин как отечественного, так и импортного производства. Оформить
+                        Паспорт домашнего животного и необходимые для транспортировки (как животных, так и грузов)
+                        ветеринарные сопроводительные документы.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="Image/Cards/card3.png" alt="Услуга 3" onclick="openLightBox('Image/Cards/card3.png')">
+                <div class="card-text">
+                    <h2>Экспертизы</h2>
+                    <p>На 14 продовольственных рынках города работу по обеспечению сырья и продукции животного и
+                        растительного происхождения осуществляют ветеринарные врачи. В лабораториях
+                        ветеринарно-санитарной экспертизы проводится широкий спектр исследований мяса и мясопродуктов,
+                        молока и молочной продукции, овощей, фруктов, меда и продуктов пчеловодства, поступающих для
+                        реализации на рынки нашего города.</p>
+                </div>
+            </div>
+            </div>
+            <!-- Лайбокс для всех картинок -->
+            <div class="lightbox" id="lightbox">
+                <span class="close-btn" onclick="closeLightBox()">X</span>
+                <img id="lightBoxImage" title="Увеличенное фото" alt="Увеличенное фото" src="">
+            </div>
+        
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p><i class="fas fa-phone"></i>&nbsp;<a href="tel:+79871234567">+7(987)1234567</a></p>
+            <p><i class="fas fa-envelope"></i>&nbsp;<a href="mailto:info@mysite.ru">info@mysite.ru</a></p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <p>
+                <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                 <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-wikipedia-w"></i></a>
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Наша миссия</h3>
+            <p>Мы заботимся о здоровье животных и безопасности продукции животного происхождения, чтобы каждый житель города мог доверять качеству и быть уверен в благополучии своих питомцев</p>
+        </div>
+    </footer>
+
+
+
+    <button id="topBtn" onclick="scrollToTop()">↑</button>
+    <script src="js/gotop.js"></script>
+    <script src="js/bmenu.js"></script>
+    <script src="js/lbox.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+
+</html>

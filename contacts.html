@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Наши контакты">
+    <!-- Font Awesome - для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <!-- Наш CSS - кастомные стили -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Как связаться с нами</title>
+</head>
+
+<body>
+    <!-- ШАПКА -->
+    <header class="top-bar">
+        <div class="top-logo">
+            <a href="index.html"><img src="Image/Cards/logo.png" alt=""></a>
+        </div>
+        <div class="top-slogan">От пикселей к образу</div>
+        <div class="top-phone">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+79871234567">+7 (987) 123-45-67</a>
+            <button id="themeToggle">
+                <img id="themeIcon" src="Image/Icons/moon.svg" alt="Тёмная тема">
+            </button>
+        </div>
+    </header>
+    <!-- МЕНЮ -->
+    <nav class="menu-wrapper">
+        <button class="menu-icon"><i class="fas fa-bars"></i></button>
+        <ul class="menu-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html" class="active">Контакты</a></li>
+        </ul>
+    </nav>
+    <!-- КОНТЕНТ -->
+    <main class="contacts">
+        <h1>Как нас найти</h1>
+        <div class="content-wrapper">
+            <div class="map-container">
+                <div style="position:relative;overflow:hidden;">
+                    <a href="https://yandex.ru/maps/org/gosudarstvennaya_veterinarnaya_stantsiya/1010585419/?utm_medium=mapframe&utm_source=maps"
+                        style="color:#eee;font-size:12px;position:absolute;top:0px;">Государственная ветеринарная
+                        станция</a>
+                    <a href="https://yandex.ru/maps/2/saint-petersburg/category/veterinary_clinic/184107216/?utm_medium=mapframe&utm_source=maps"
+                        style="color:#eee;font-size:12px;position:absolute;top:14px;">Ветеринарная клиника в
+                        Санкт‑Петербурге</a>
+                    <a href="https://yandex.ru/maps/2/saint-petersburg/category/veterinary_laboratory/13885210461/?utm_medium=mapframe&utm_source=maps"
+                        style="color:#eee;font-size:12px;position:absolute;top:28px;">Ветеринарная лаборатория в
+                        Санкт‑Петербурге</a>
+                    <iframe
+                        src="https://yandex.ru/map-widget/v1/org/gosudarstvennaya_veterinarnaya_stantsiya/1010585419/?ll=30.491085%2C59.964161&z=17"
+                        width="560" height="400" frameborder="1" allowfullscreen="true"
+                        style="position:relative;"></iframe>
+                </div>
+            </div>
+            <div class="form-container">
+                <h2>Обратная связь</h2>
+                <form class="feedback">
+                    <label for="name">Имя: </label>
+                    <input type="text" placeholder="Ваше имя" id="name" name="name" required />
+                    <label for="email">E-mail: </label>
+                    <input type="email" id="email" name="email" required />
+                    <label for="message">Ваше сообщение: </label>
+                    <textarea name="message" rows="5" id="message" required>Ваше сообщение</textarea>
+                    <input type="submit" value="Отправить">
+                </form>
+            </div>
+        </div>
+        <h4>Фото входа в клинику</h4>
+        <div class="photo">
+            <img src="Image/Photos/enter1.png" alt="" onclick="openLightBox(this.src)">
+            <img src="Image/Photos/enter2.png" alt="" onclick="openLightBox(this.src)">
+            <img src="Image/Photos/enter3.png" alt="" onclick="openLightBox(this.src)">
+        </div>
+        <div class="lightbox" id="lightbox">
+    <span class="close-btn" onclick="closeLightBox()">×</span>
+    <img id="lightBoxImage" alt="Увеличенное фото">
+</div>
+    </main>
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p><i class="fas fa-phone"></i>&nbsp;<a href="tel:+79871234567">+7 (987) 123-45-67</a></p>
+            <p><i class="fas fa-envelope"></i>&nbsp;<a href="mailto:info@mysite.ru">info@mysite.ru</a></p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <p>
+                <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-wikipedia-w"></i></a>
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Наша миссия</h3>
+            <p>Мы заботимся о здоровье животных и безопасности продукции животного происхождения, чтобы каждый житель города мог доверять качеству и быть уверен в благополучии своих питомцев</p>
+        </div>
+    </footer>
+    <button id="topBtn" onclick="scrollToTop()">↑</button>
+    <script src="js/gotop.js"></script>
+    <script src="js/bmenu.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lbox.js"></script>
+</body>
+
+</html>
