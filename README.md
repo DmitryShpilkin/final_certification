@@ -16,7 +16,7 @@
 ---
 
 ## Демонстрация 🎬
-[Посмотреть демо-сайт]([https://your-demo-link-here.netlify.app](https://dmitryshpilkin.github.io/final_certification/))
+[Посмотреть демо-сайт](https://dmitryshpilkin.github.io/final_certification/))
 
 ## Технологии 🛠️
 
