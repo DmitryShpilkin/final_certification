@@ -1,4 +1,4 @@
-# 🐾 Ветклиника «Здоровый хвост»
+# 🐾 ГБУ «Санкт-Петербургская горветстанция»
 
 **Учебный проект**: трёхстраничный сайт ветеринарной клиники на HTML/CSS и JavaScript с использованием Bootstrap 5.
 
@@ -16,21 +16,7 @@
 ---
 
 ## Демонстрация 🎬
-
-[Посмотреть демо-сайт](https://your-demo-link-here.netlify.app)
-*(Не забудьте заменить эту ссылку!)* 
-
-<details>
-<summary>Скриншоты</summary>
-
-<p align="center">
-  <img src="./preview.png" alt="Главная страница" width="360"/>
-  <br><em>Адаптивная главная страница на мобильном устройстве.</em>
-</p>
-
-</details>
-
----
+[Посмотреть демо-сайт]([https://your-demo-link-here.netlify.app](https://dmitryshpilkin.github.io/final_certification/))
 
 ## Технологии 🛠️
 
